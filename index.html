@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Pedro Henrique ferreira</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="header">
+        <div class="logo">Meu<span>Portfólio</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle" aria-label="Alternar Tema">☀️ Tema</button>
+    </header>
+
+    <main>
+        <section id="sobre" class="section">
+            <div class="content">
+                <h1>Olá, eu sou <span class="destaque">Pedro Henrique ferreira</span></h1>
+                <p class="subtitulo">Estudante de Tecnologia / Vendedor</p>
+                <p class="bio">
+                   atualmente trabalhando com vendas de materias elétricos enquanto curso análise e Desenvolvimento de Sistemas.
+                </p>
+                
+                <div class="hobbies">
+                    <h3>Meus Hobbies:</h3>
+                    <ul>
+                        <li>🎸 baixista</li>
+                        <li>🎮 Jogos de ação</li>
+                        <li>📚 Leitura de ficção científica</li>
+                        <li>🐟 Aquarista</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="formacao" class="section alt-bg">
+            <h2>Minha Formação</h2>
+            <div class="grid-formacao">
+                <div class="card">
+                    <h3>Educação Recente</h3>
+                    <p><strong>Curso Superior em Análise e Desenvolvimento de Sistemas</strong></p>
+                    <p>Instituição de Ensino Uninter| Conclusão: 2028</p>
+                </div>
+                <div class="card">
+                    <h3>Cursos Complementares</h3>
+                    <p>• Web Completo (HTML5, CSS3, JS) - 40h</p>
+                    <p>• Git e GitHub para versionamento - 10h</p>
+                </div>
+                <div class="card">
+                    <h3>Idiomas</h3>
+                    <p><strong>Português:</strong> Nativo</p>
+                    <p><strong>Inglês:</strong> Técnico / Intermediário</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="section">
+            <h2>Meus Projetos</h2>
+            <p class="section-desc">Alguns dos trabalhos pessoais já realizados:</p>
+            
+            <div class="grid-portfolio">
+                <div class="proj-card">
+                    <h3>Trabalho calculo planos de saude em Python.</h3>
+                    <p>Codigo para calculo de valor de planos de saude.</p>
+                    <a href="https://github.com/PedroHF2/planos-de-saude.py.git">Ver no GitHub</a>
+                </div>
+                <div class="proj-card">
+                    <h3>Trabalho Cofrinho em Java</h3>
+                    <p>Sistema de conversao e armazenamento de moedas..</p>
+                    <a href="https://github.com/PedroHF2/Trabalho-cofrinho-.git">Ver no GitHub</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section alt-bg">
+            <h2>Entre em Contato</h2>
+            <p class="section-desc">Preencha o formulário abaixo e retornarei o mais breve possível.</p>
+
+            <form id="form-contato" novalidate>
+                <div class="input-group">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Ex: Maria Silva">
+                </div>
+
+                <div class="input-group">
+                    <label for="email">E-mail principal:</label>
+                    <input type="email" id="email" name="email" placeholder="exemplo@dominio.com">
+                </div>
+
+                <div class="input-group">
+                    <label for="mensagem">Sua Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva aqui o seu texto..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido por Pedro Henrique ferreira &copy; 2026 — Disciplina de Desenvolvimento Web</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

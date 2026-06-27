@@ -1,0 +1,195 @@
+/* VARIÁVEIS DE TEMA (Permite alternar entre Claro/Escuro facilmente)*/
+:root {
+    --bg-color: #d6d9dd;
+    --bg-alt: #e9ecef;
+    --text-color: #212529;
+    --primary-color: #5b45d8;
+    --card-bg: #ffffff;
+    --header-bg: rgba(255, 255, 255, 0.95);
+    --border-color: #dee2e6;
+}
+
+body.dark-mode {
+    --bg-color: #121212;
+    --bg-alt: #1e1e1e;
+    --text-color: #f1f1f1;
+    --primary-color: #5b45d8;
+    --card-bg: #2d2d2d;
+    --header-bg: rgba(18, 18, 18, 0.95);
+    --border-color: #444444;
+}
+
+/*  RESET BÁSICO E COMPORTAMENTO GERAL*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+    line-height: 1.6;
+}
+
+/* CABEÇALHO E MENU NAVEGAÇÃO */
+header {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background-color: var(--header-bg);
+    border-bottom: 1px solid var(--border-color);
+    backdrop-filter: blur(5px);
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.logo span {
+    color: var(--primary-color);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+
+#theme-toggle {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* ESTILOS DAS SEÇÕES (GENÉRICO) */
+.section {
+    padding: 80px 10%;
+    min-height: 80vh; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.alt-bg {
+    background-color: var(--bg-alt);
+}
+
+h1 { font-size: 2.8rem; margin-bottom: 10px;}
+h2 { font-size: 2rem; margin-bottom: 30px; text-align: center; color: var(--primary-color);}
+.destaque { color: var(--primary-color); }
+.section-desc { text-align: center; margin-bottom: 40px; }
+
+/* CARDS (Formação e Portfólio) */
+.grid-formacao, .grid-portfolio {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1px));
+    gap: 20px;
+}
+
+.card, .proj-card {
+    background-color: var(--card-bg);
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.proj-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.btn-proj {
+    display: inline-block;
+    margin-top: 15px;
+    text-align: center;
+    background-color: var(--primary-color);
+    color: #fff !important;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* FORMULÁRIO DE CONTATO */
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    background-color: var(--card-bg);
+    color: var(--text-color);
+}
+
+.btn-enviar {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn-enviar:hover { opacity: 0.9; }
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--bg-alt);
+    font-size: 0.9rem;
+    border-top: 1px solid var(--border-color);
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+    header { flex-direction: column; gap: 15px; }
+    .nav-links { flex-wrap: wrap; justify-content: center; gap: 10px; }
+    .section { padding: 60px 5%; }
+    h1 { font-size: 2rem; }
+}
